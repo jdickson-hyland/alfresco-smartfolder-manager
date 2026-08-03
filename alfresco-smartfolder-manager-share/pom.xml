@@ -3,9 +3,9 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>alfresco-smartfolder-manager-share</artifactId>
-    <name>Alfresco Share JAR Module</name>
+    <name>Alfresco Smart Folder Manager - Share JAR</name>
     <packaging>jar</packaging>
-    <description>Sample Share JAR Module (to be included in the share.war) - part of AIO - SDK 4.11.0</description>
+    <description>Share JAR module (included in the share.war)</description>
 
     <parent>
         <groupId>org.alfresco</groupId>

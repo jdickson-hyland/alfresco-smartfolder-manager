@@ -3,8 +3,8 @@
   <groupId>org.alfresco</groupId>
   <artifactId>alfresco-smartfolder-manager</artifactId>
   <version>1.0-SNAPSHOT</version>
-  <name>AIO - SDK 4.11.0</name>
-  <description>All-In-One (AIO) project for SDK 4.11.0</description>
+  <name>Alfresco Smart Folder Manager</name>
+  <description>All-In-One (AIO) project providing an admin UI to design and deploy Smart Folder Templates</description>
   <packaging>pom</packaging>
   <licenses>
     <license>
@@ -55,7 +55,6 @@
     <dependency>
       <groupId>org.mockito</groupId>
       <artifactId>mockito-core</artifactId>
-      <version>4.2.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
