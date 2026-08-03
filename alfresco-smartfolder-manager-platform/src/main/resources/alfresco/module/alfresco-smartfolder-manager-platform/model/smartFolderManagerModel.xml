@@ -12,7 +12,7 @@
     </imports>
 
     <namespaces>
-        <namespace uri="http://www.hyland.com/model/smartfoldermanager/1.0" prefix="sfmgr"/>
+        <namespace uri="http://www.alfresco.org/model/smartfoldermanager/1.0" prefix="sfmgr"/>
     </namespaces>
 
     <aspects>

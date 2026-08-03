@@ -4,7 +4,7 @@
             <tool id="smartfolder-manager"
                   label="Smart Folder Manager"
                   description="Create and manage Smart Folder Templates"
-                  url="/page/hdp/ws/hyland/smartfoldermanager"/>
+                  url="/page/hdp/ws/alfresco/smartfoldermanager"/>
         </tools>
     </config>
 </alfresco-config>

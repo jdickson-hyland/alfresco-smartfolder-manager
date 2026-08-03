@@ -1,6 +1,6 @@
-package com.hyland.alfresco.smartfoldermanager.bootstrap;
+package org.alfresco.smartfoldermanager.bootstrap;
 
-import com.hyland.alfresco.smartfoldermanager.service.SmartFolderTemplateService;
+import org.alfresco.smartfoldermanager.service.SmartFolderTemplateService;
 import org.alfresco.repo.module.AbstractModuleComponent;
 import org.alfresco.repo.security.authentication.AuthenticationUtil;
 

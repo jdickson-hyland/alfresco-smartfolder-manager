@@ -2,10 +2,17 @@
 
 export COMPOSE_FILE_PATH="${PWD}/target/classes/docker/docker-compose.yml"
 
-if [ -z "${M2_HOME}" ]; then
-  export MVN_EXEC="mvn"
+# Build via dmvn by default so the local Maven repo lives in a Docker volume,
+# never on the host filesystem. Set DOCKER_MVN=false to use a host mvn instead.
+if [ "${DOCKER_MVN}" = "false" ]; then
+  if [ -z "${M2_HOME}" ]; then
+    export MVN_EXEC="mvn"
+  else
+    export MVN_EXEC="${M2_HOME}/bin/mvn"
+  fi
 else
-  export MVN_EXEC="${M2_HOME}/bin/mvn"
+  # Prefer a global `dmvn` on PATH; fall back to one in the project root.
+  export MVN_EXEC="$(command -v dmvn || echo "${PWD}/dmvn")"
 fi
 
 start() {

@@ -8,7 +8,7 @@
     <description>Sample Share JAR Module (to be included in the share.war) - part of AIO - SDK 4.11.0</description>
 
     <parent>
-        <groupId>com.hyland</groupId>
+        <groupId>org.alfresco</groupId>
         <artifactId>alfresco-smartfolder-manager</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>

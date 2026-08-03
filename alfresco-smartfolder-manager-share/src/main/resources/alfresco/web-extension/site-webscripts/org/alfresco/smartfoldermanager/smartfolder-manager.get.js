@@ -1,6 +1,6 @@
 // Server-side controller: pre-load template list for initial render
 var connector = remote.connect("alfresco");
-var result = connector.get("/hyland/smartfolders/templates");
+var result = connector.get("/alfresco/smartfolders/templates");
 
 if (result.status.code == 200) {
     var data = JSON.parse(result);

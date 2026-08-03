@@ -1,8 +1,8 @@
-package com.hyland.alfresco.smartfoldermanager.service;
+package org.alfresco.smartfoldermanager.service;
 
-import com.hyland.alfresco.smartfoldermanager.model.ClassInfo;
-import com.hyland.alfresco.smartfoldermanager.model.ModelInfo;
-import com.hyland.alfresco.smartfoldermanager.model.PropertyInfo;
+import org.alfresco.smartfoldermanager.model.ClassInfo;
+import org.alfresco.smartfoldermanager.model.ModelInfo;
+import org.alfresco.smartfoldermanager.model.PropertyInfo;
 import org.alfresco.service.cmr.dictionary.AspectDefinition;
 import org.alfresco.service.cmr.dictionary.ClassDefinition;
 import org.alfresco.service.cmr.dictionary.DictionaryService;
@@ -31,7 +31,7 @@ public class SmartFolderModelServiceImpl implements SmartFolderModelService {
         "http://www.alfresco.org/model/activiti-bpmn/1.0",
         "http://www.alfresco.org/model/bpm/1.0",
         "http://www.alfresco.org/model/site/1.0",
-        "http://www.hyland.com/model/smartfoldermanager/1.0"
+        "http://www.alfresco.org/model/smartfoldermanager/1.0"
     ));
 
     private DictionaryService dictionaryService;

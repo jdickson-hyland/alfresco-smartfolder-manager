@@ -1,8 +1,8 @@
-package com.hyland.alfresco.smartfoldermanager.service;
+package org.alfresco.smartfoldermanager.service;
 
-import com.hyland.alfresco.smartfoldermanager.model.ClassInfo;
-import com.hyland.alfresco.smartfoldermanager.model.ModelInfo;
-import com.hyland.alfresco.smartfoldermanager.model.PropertyInfo;
+import org.alfresco.smartfoldermanager.model.ClassInfo;
+import org.alfresco.smartfoldermanager.model.ModelInfo;
+import org.alfresco.smartfoldermanager.model.PropertyInfo;
 
 import java.util.List;
 

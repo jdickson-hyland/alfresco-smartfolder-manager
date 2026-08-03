@@ -1,8 +1,8 @@
-package com.hyland.alfresco.smartfoldermanager.service;
+package org.alfresco.smartfoldermanager.service;
 
-import com.hyland.alfresco.smartfoldermanager.model.SfmgrModel;
-import com.hyland.alfresco.smartfoldermanager.model.TemplateInfo;
-import com.hyland.alfresco.smartfoldermanager.model.VersionInfo;
+import org.alfresco.smartfoldermanager.model.SfmgrModel;
+import org.alfresco.smartfoldermanager.model.TemplateInfo;
+import org.alfresco.smartfoldermanager.model.VersionInfo;
 import org.alfresco.model.ContentModel;
 import org.alfresco.repo.security.authentication.AuthenticationUtil;
 import org.alfresco.repo.version.VersionModel;

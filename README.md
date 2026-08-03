@@ -17,7 +17,7 @@ An Alfresco Content Services extension that lets administrators visually design 
 Share Admin Console (/share/page/console/admin-console/smartfolder-manager)
   └── Vanilla JS + FreeMarker (three views: list, editor, version history)
 
-Repository REST API  base: /alfresco/s/hyland/smartfolders
+Repository REST API  base: /alfresco/s/alfresco/smartfolders
   ├── GET  /models                                    list non-system content models
   ├── GET  /models/{prefix}/classes                   types + aspects for a model
   ├── GET  /classes/{prefix}/{localName}/properties   properties for a class
@@ -43,7 +43,7 @@ Repository REST API  base: /alfresco/s/hyland/smartfolders
 ### Platform tier key files
 
 ```text
-src/main/java/com/hyland/alfresco/smartfoldermanager/
+src/main/java/org/alfresco/smartfoldermanager/
 ├── model/
 │   ├── SfmgrModel.java              QName constants (sfmgr: namespace + smf:smartFolderTemplate)
 │   ├── ModelInfo / ClassInfo / PropertyInfo.java   API response POJOs
@@ -59,7 +59,7 @@ src/main/java/com/hyland/alfresco/smartfoldermanager/
     └── (13 web script classes)
 
 src/main/resources/
-├── alfresco/extension/templates/webscripts/hyland/smartfolders/
+├── alfresco/extension/templates/webscripts/alfresco/smartfolders/
 │   └── (13 .desc.xml descriptor files)
 └── alfresco/module/alfresco-smartfolder-manager-platform/
     ├── model/smartFolderManagerModel.xml           sfmgr:templateMetadata aspect
@@ -72,7 +72,7 @@ src/main/resources/
 ```text
 src/main/resources/
 ├── META-INF/share-config-custom.xml               AdminConsole tool registration
-└── alfresco/web-extension/site-webscripts/com/hyland/smartfoldermanager/
+└── alfresco/web-extension/site-webscripts/org/alfresco/smartfoldermanager/
     ├── smartfolder-manager.get.desc.xml
     ├── smartfolder-manager.get.js                 pre-loads template list server-side
     └── smartfolder-manager.get.html.ftl           full admin UI + inline JS
@@ -115,7 +115,7 @@ Key rules enforced by the validator:
 
 ## Custom content model
 
-Namespace: `http://www.hyland.com/model/smartfoldermanager/1.0` (prefix `sfmgr`)
+Namespace: `http://www.alfresco.org/model/smartfoldermanager/1.0` (prefix `sfmgr`)
 
 | Element | Type | Purpose |
 | ------- | ---- | ------- |

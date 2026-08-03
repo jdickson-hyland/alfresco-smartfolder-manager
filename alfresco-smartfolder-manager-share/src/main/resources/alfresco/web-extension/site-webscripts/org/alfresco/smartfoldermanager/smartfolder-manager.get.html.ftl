@@ -212,7 +212,7 @@
 
 <script>
 (function() {
-    var PROXY = Alfresco.constants.PROXY_URI + "hyland/smartfolders";
+    var PROXY = Alfresco.constants.PROXY_URI + "alfresco/smartfolders";
     var _nodeCounter = 0;
 
     var state = {

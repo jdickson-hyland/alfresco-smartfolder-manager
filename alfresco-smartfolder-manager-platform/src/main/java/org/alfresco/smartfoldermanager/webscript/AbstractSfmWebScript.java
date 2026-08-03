@@ -1,4 +1,4 @@
-package com.hyland.alfresco.smartfoldermanager.webscript;
+package org.alfresco.smartfoldermanager.webscript;
 
 import org.alfresco.service.cmr.repository.NodeRef;
 import org.alfresco.service.cmr.repository.StoreRef;

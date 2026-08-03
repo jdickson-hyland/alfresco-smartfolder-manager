@@ -1,7 +1,7 @@
-package com.hyland.alfresco.smartfoldermanager.service;
+package org.alfresco.smartfoldermanager.service;
 
-import com.hyland.alfresco.smartfoldermanager.model.ValidationResult;
-import com.hyland.alfresco.smartfoldermanager.model.ValidationResult.ValidationError;
+import org.alfresco.smartfoldermanager.model.ValidationResult;
+import org.alfresco.smartfoldermanager.model.ValidationResult.ValidationError;
 import org.alfresco.service.cmr.dictionary.DictionaryService;
 import org.alfresco.service.namespace.NamespaceService;
 import org.alfresco.service.namespace.QName;

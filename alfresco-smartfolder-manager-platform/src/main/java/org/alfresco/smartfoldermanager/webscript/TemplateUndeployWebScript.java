@@ -1,6 +1,6 @@
-package com.hyland.alfresco.smartfoldermanager.webscript;
+package org.alfresco.smartfoldermanager.webscript;
 
-import com.hyland.alfresco.smartfoldermanager.service.SmartFolderTemplateService;
+import org.alfresco.smartfoldermanager.service.SmartFolderTemplateService;
 import org.alfresco.service.cmr.repository.InvalidNodeRefException;
 import org.alfresco.service.cmr.repository.NodeRef;
 import org.springframework.extensions.webscripts.WebScriptRequest;

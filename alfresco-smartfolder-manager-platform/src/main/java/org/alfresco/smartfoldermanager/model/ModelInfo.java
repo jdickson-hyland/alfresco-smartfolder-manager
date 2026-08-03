@@ -1,4 +1,4 @@
-package com.hyland.alfresco.smartfoldermanager.model;
+package org.alfresco.smartfoldermanager.model;
 
 import org.json.JSONObject;
 

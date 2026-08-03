@@ -1,7 +1,7 @@
-package com.hyland.alfresco.smartfoldermanager.webscript;
+package org.alfresco.smartfoldermanager.webscript;
 
-import com.hyland.alfresco.smartfoldermanager.model.ValidationResult;
-import com.hyland.alfresco.smartfoldermanager.service.SmartFolderTemplateValidator;
+import org.alfresco.smartfoldermanager.model.ValidationResult;
+import org.alfresco.smartfoldermanager.service.SmartFolderTemplateValidator;
 import org.springframework.extensions.webscripts.WebScriptRequest;
 import org.springframework.extensions.webscripts.WebScriptResponse;
 import org.json.JSONObject;

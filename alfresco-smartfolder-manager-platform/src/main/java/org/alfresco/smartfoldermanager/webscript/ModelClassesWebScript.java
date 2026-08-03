@@ -1,7 +1,7 @@
-package com.hyland.alfresco.smartfoldermanager.webscript;
+package org.alfresco.smartfoldermanager.webscript;
 
-import com.hyland.alfresco.smartfoldermanager.model.ClassInfo;
-import com.hyland.alfresco.smartfoldermanager.service.SmartFolderModelService;
+import org.alfresco.smartfoldermanager.model.ClassInfo;
+import org.alfresco.smartfoldermanager.service.SmartFolderModelService;
 import org.springframework.extensions.webscripts.WebScriptRequest;
 import org.springframework.extensions.webscripts.WebScriptResponse;
 import org.json.JSONArray;
