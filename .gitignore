@@ -36,3 +36,7 @@ tmp/
 
 # macOS
 *.DS_Store
+
+# Claude Code (personal/local settings; shared .claude/settings.json stays tracked)
+.claude/settings.local.json
+CLAUDE.md
