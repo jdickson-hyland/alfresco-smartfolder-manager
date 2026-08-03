@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.alfresco</groupId>
   <artifactId>alfresco-smartfolder-manager</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0</version>
   <name>Alfresco Smart Folder Manager</name>
   <description>All-In-One (AIO) project providing an admin UI to design and deploy Smart Folder Templates</description>
   <packaging>pom</packaging>

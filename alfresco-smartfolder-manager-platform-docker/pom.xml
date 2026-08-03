@@ -10,7 +10,7 @@
     <parent>
         <groupId>org.alfresco</groupId>
         <artifactId>alfresco-smartfolder-manager</artifactId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0.0</version>
     </parent>
 
     <properties>
@@ -20,12 +20,12 @@
         <dependency>
             <groupId>org.alfresco</groupId>
             <artifactId>alfresco-smartfolder-manager-platform</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0.0</version>
         </dependency>
         <dependency>
             <groupId>org.alfresco</groupId>
             <artifactId>alfresco-smartfolder-manager-integration-tests</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0.0</version>
             <scope>test</scope>
             <classifier>tests</classifier>
         </dependency>
